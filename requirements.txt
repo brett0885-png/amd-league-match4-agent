@@ -1,0 +1,14 @@
+# Agent dependencies (web retrieval pipeline). Deliberately torch-free so
+# pip can never replace the base image's ROCm torch with a CUDA build.
+# PINNED 2026-11-23 (Table consult action: freeze the environment) to the
+# exact versions verified working in the project's local venv. The
+# Dockerfile's build-time import checks remain the gate on the base
+# image's Python 3.14.
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.1.3
+# Browser-impersonating HTTP transport: search engines answer plain
+# requests clients with challenge pages (observed: DuckDuckGo returns an
+# HTTP 202 bot page, zero results). curl_cffi's Chrome impersonation gets
+# the real results. No torch dependency.
+curl-cffi==0.17.0

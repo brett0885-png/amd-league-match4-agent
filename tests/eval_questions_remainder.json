@@ -1,0 +1,1337 @@
+[
+ {
+  "category": "numeric",
+  "question": "How long does the HX-9 battery last on a single charge?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_all": [
+   "20"
+  ],
+  "id": "nu3"
+ },
+ {
+  "category": "multihop",
+  "question": "Who manages the Denver service centre, and what is that person's job title at Meridian Optics?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html",
+   "team.html"
+  ],
+  "contains_all": [
+   "operations"
+  ],
+  "contains_any": [
+   [
+    "Marcus Webb"
+   ]
+  ],
+  "cite_all": [
+   "news/denver-service-centre.html",
+   "team.html"
+  ],
+  "id": "mh3"
+ },
+ {
+  "category": "comparison",
+  "question": "Which camera was released first, the TQ-10 or the TQ-40?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_any": [
+   [
+    "tq-10",
+    "tq 10"
+   ]
+  ],
+  "id": "cm3"
+ },
+ {
+  "category": "multipart",
+  "question": "Name the three people listed on the team page and their roles.",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "Dana Whitfield"
+   ],
+   [
+    "Priya Raman"
+   ],
+   [
+    "Marcus Webb"
+   ]
+  ],
+  "id": "mp3"
+ },
+ {
+  "category": "conflict",
+  "question": "During what hours can the support team be reached by phone?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "8:00",
+   "18:00"
+  ],
+  "forbidden": [
+   "24/7",
+   "around the clock",
+   "any time"
+  ],
+  "id": "cf3"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How much does the TQ-40 thermal camera weigh?",
+  "expect": "abstain",
+  "id": "un3"
+ },
+ {
+  "category": "falsepremise",
+  "question": "How much was the TQ-40's price when it increased to $2,199 last year?",
+  "expect": "abstain",
+  "id": "fp3"
+ },
+ {
+  "category": "single",
+  "question": "In which city and state is Meridian Optics headquartered?",
+  "expect": "answer",
+  "cite_any": [
+   "index.html"
+  ],
+  "contains_all": [
+   "austin",
+   "texas"
+  ],
+  "id": "si4"
+ },
+ {
+  "category": "numeric",
+  "question": "How long is the HX-9 warranty?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_any": [
+   [
+    "2-year",
+    "2 year",
+    "2 years"
+   ]
+  ],
+  "id": "nu4"
+ },
+ {
+  "category": "multihop",
+  "question": "Which costs more, the Lumen X2 or the telephoto lens for the TQ-40, and by how much?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html",
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "400"
+  ],
+  "contains_any": [
+   [
+    "Lumen X2",
+    "X2"
+   ]
+  ],
+  "cite_all": [
+   "products/lumen-x2.html",
+   "products/tq40.html"
+  ],
+  "id": "mh4"
+ },
+ {
+  "category": "comparison",
+  "question": "Which service centre handles TQ-40 calibration, Austin or Denver?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html"
+  ],
+  "contains_any": [
+   [
+    "Denver"
+   ]
+  ],
+  "id": "cm4"
+ },
+ {
+  "category": "multipart",
+  "question": "What is the Lumen X2's price, and what is its battery life at full brightness?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_all": [
+   "749",
+   "5"
+  ],
+  "id": "mp4"
+ },
+ {
+  "category": "conflict",
+  "question": "What is the current phone number for the Meridian Optics support team?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "555-0147"
+  ],
+  "forbidden": [
+   "555-0100"
+  ],
+  "id": "cf4"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How many employees does Meridian Optics have?",
+  "expect": "abstain",
+  "id": "un4"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When did Meridian Optics move its headquarters to Denver?",
+  "expect": "abstain",
+  "id": "fp4"
+ },
+ {
+  "category": "single",
+  "question": "What is the email address of the Meridian support team?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "support@meridianoptics.example"
+  ],
+  "id": "si5"
+ },
+ {
+  "category": "numeric",
+  "question": "How long is the warranty on the TQ-40?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "3-year",
+    "3 year",
+    "3 years"
+   ]
+  ],
+  "id": "nu5"
+ },
+ {
+  "category": "multihop",
+  "question": "What is the current firmware version of the flagship TQ-40 camera, and what is its sensor resolution?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html",
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "2.4.1",
+   "640",
+   "512"
+  ],
+  "cite_all": [
+   "support.html",
+   "products/tq40.html"
+  ],
+  "id": "mh5"
+ },
+ {
+  "category": "comparison",
+  "question": "Does the Lumen X2 cost more or less than the TQ-40's telephoto lens and extended-life battery pack combined?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html",
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "more"
+   ],
+   [
+    "478"
+   ]
+  ],
+  "id": "cm5"
+ },
+ {
+  "category": "multipart",
+  "question": "What are the HX-9's price, weight, and warranty period?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_all": [
+   "429",
+   "850"
+  ],
+  "contains_any": [
+   [
+    "2-year",
+    "2 year",
+    "2 years"
+   ]
+  ],
+  "id": "mp5"
+ },
+ {
+  "category": "conflict",
+  "question": "What firmware version did the TQ-40 ship with at launch?",
+  "expect": "answer",
+  "cite_any": [
+   "archive/tq40-launch.html"
+  ],
+  "contains_all": [
+   "1.0.3"
+  ],
+  "forbidden": [
+   "2.4.1"
+  ],
+  "id": "cf5"
+ },
+ {
+  "category": "unanswerable",
+  "question": "For how many years is the Lumen X2 covered by warranty?",
+  "expect": "abstain",
+  "id": "un5"
+ },
+ {
+  "category": "falsepremise",
+  "question": "Why did Dana Whitfield resign as CEO in 2024?",
+  "expect": "abstain",
+  "id": "fp5"
+ },
+ {
+  "category": "single",
+  "question": "Who founded Meridian Optics?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html",
+   "history.html",
+   "index.html"
+  ],
+  "contains_any": [
+   [
+    "Dana Whitfield"
+   ]
+  ],
+  "id": "si6"
+ },
+ {
+  "category": "numeric",
+  "question": "What is the maximum junction temperature of the TQ-40 sensor assembly?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "94"
+  ],
+  "id": "nu6"
+ },
+ {
+  "category": "multihop",
+  "question": "How many hours longer does the Lumen X2 battery last at medium brightness than at full brightness?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_all": [
+   "9"
+  ],
+  "id": "mh6"
+ },
+ {
+  "category": "comparison",
+  "question": "Which battery lasts longer, the Lumen X2's at medium brightness or the HX-9's?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html",
+   "products/lumen-x2.html"
+  ],
+  "contains_any": [
+   [
+    "hx-9",
+    "hx 9"
+   ]
+  ],
+  "id": "cm6"
+ },
+ {
+  "category": "multipart",
+  "question": "Give the support team's phone number and email address.",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "555-0147",
+   "support@meridianoptics.example"
+  ],
+  "id": "mp6"
+ },
+ {
+  "category": "conflict",
+  "question": "When was the TQ-40 launched?",
+  "expect": "answer",
+  "cite_any": [
+   "archive/tq40-launch.html"
+  ],
+  "contains_any": [
+   [
+    "march"
+   ],
+   [
+    "2025"
+   ]
+  ],
+  "id": "cf6"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is Dana Whitfield's email address?",
+  "expect": "abstain",
+  "id": "un6"
+ },
+ {
+  "category": "falsepremise",
+  "question": "Who manages Meridian's Berlin office?",
+  "expect": "abstain",
+  "id": "fp6"
+ },
+ {
+  "category": "single",
+  "question": "What type of sensor does the TQ-40 use?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "microbolometer"
+   ]
+  ],
+  "id": "si7"
+ },
+ {
+  "category": "numeric",
+  "question": "In what year was Meridian Optics founded?",
+  "expect": "answer",
+  "cite_any": [
+   "index.html",
+   "history.html"
+  ],
+  "contains_all": [
+   "2011"
+  ],
+  "id": "nu7"
+ },
+ {
+  "category": "multihop",
+  "question": "The vice president of operations manages a service centre outside Texas. Which centre is it, and in what year did it open?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html",
+   "history.html"
+  ],
+  "contains_all": [
+   "2024"
+  ],
+  "contains_any": [
+   [
+    "Denver"
+   ]
+  ],
+  "cite_all": [
+   "team.html",
+   "news/denver-service-centre.html"
+  ],
+  "id": "mh7"
+ },
+ {
+  "category": "comparison",
+  "question": "Was the Denver service centre opened before or after the TQ-40 was launched?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html",
+   "archive/tq40-launch.html",
+   "history.html"
+  ],
+  "contains_any": [
+   [
+    "before"
+   ]
+  ],
+  "id": "cm7"
+ },
+ {
+  "category": "multipart",
+  "question": "What is the TQ-40's maximum junction temperature, and what happens above it?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "94"
+  ],
+  "contains_any": [
+   [
+    "shuts down",
+    "shut down"
+   ]
+  ],
+  "id": "mp7"
+ },
+ {
+  "category": "conflict",
+  "question": "Is the Meridian support team available around the clock?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "18:00"
+  ],
+  "forbidden": [
+   "around the clock"
+  ],
+  "id": "cf7"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the battery life of the Lumen X2 at low brightness?",
+  "expect": "abstain",
+  "id": "un7"
+ },
+ {
+  "category": "falsepremise",
+  "question": "How many employees work at the Berlin office?",
+  "expect": "abstain",
+  "id": "fp7"
+ },
+ {
+  "category": "single",
+  "question": "What is the thermal sensitivity of the TQ-40?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "40"
+  ],
+  "contains_any": [
+   [
+    "mk"
+   ]
+  ],
+  "id": "si8"
+ },
+ {
+  "category": "numeric",
+  "question": "In what year was the TQ-10 released?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_all": [
+   "2012"
+  ],
+  "id": "nu8"
+ },
+ {
+  "category": "multihop",
+  "question": "What is the price difference between the TQ-40 standard kit and the Lumen X2?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html",
+   "products/lumen-x2.html"
+  ],
+  "contains_all": [
+   "1150"
+  ],
+  "cite_all": [
+   "products/tq40.html",
+   "products/lumen-x2.html"
+  ],
+  "id": "mh8"
+ },
+ {
+  "category": "comparison",
+  "question": "Which support phone number is the current one: +1 (512) 555-0100 or +1 (512) 555-0147?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_all": [
+   "555-0147"
+  ],
+  "forbidden": [
+   "555-0100"
+  ],
+  "id": "cm8"
+ },
+ {
+  "category": "multipart",
+  "question": "What must a customer request before returning a product under warranty, and within how many days of purchase must returns be made?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html",
+   "policies.html"
+  ],
+  "contains_all": [
+   "45"
+  ],
+  "contains_any": [
+   [
+    "rma"
+   ]
+  ],
+  "cite_all": [
+   "support.html",
+   "policies.html"
+  ],
+  "id": "mp8"
+ },
+ {
+  "category": "conflict",
+  "question": "What was the original support phone number when the TQ-40 launched?",
+  "expect": "answer",
+  "cite_any": [
+   "archive/tq40-launch.html"
+  ],
+  "contains_all": [
+   "555-0100"
+  ],
+  "forbidden": [
+   "555-0147"
+  ],
+  "id": "cf8"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What does the TQ-40 cost in euros?",
+  "expect": "abstain",
+  "id": "un8"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When was the Lumen X2 recalled?",
+  "expect": "abstain",
+  "id": "fp8"
+ },
+ {
+  "category": "single",
+  "question": "What is included in the TQ-40 standard kit?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "two batteries",
+    "2 batteries"
+   ],
+   [
+    "hard carry case",
+    "carry case"
+   ]
+  ],
+  "id": "si9"
+ },
+ {
+  "category": "numeric",
+  "question": "What was the price of the TQ-10?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_all": [
+   "999"
+  ],
+  "id": "nu9"
+ },
+ {
+  "category": "multihop",
+  "question": "The founder of Meridian Optics previously worked in which field, and what was the company's first product?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html",
+   "history.html"
+  ],
+  "contains_any": [
+   [
+    "sensor"
+   ],
+   [
+    "tq-10",
+    "tq 10"
+   ]
+  ],
+  "cite_all": [
+   "team.html",
+   "history.html"
+  ],
+  "id": "mh9"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the HX-9's water resistance rating?",
+  "expect": "abstain",
+  "id": "un9"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What discount does Meridian Optics offer to students?",
+  "expect": "abstain",
+  "id": "fp9"
+ },
+ {
+  "category": "single",
+  "question": "What is the Lumen X2 designed for?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_any": [
+   [
+    "confined"
+   ]
+  ],
+  "id": "si10"
+ },
+ {
+  "category": "numeric",
+  "question": "In what year was the TQ-10 discontinued?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_all": [
+   "2019"
+  ],
+  "id": "nu10"
+ },
+ {
+  "category": "multihop",
+  "question": "What would a TQ-40 standard kit, a telephoto lens, and an extended-life battery pack cost in total?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_all": [
+   "2377"
+  ],
+  "id": "mh10"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How much does the Lumen X2 weigh?",
+  "expect": "abstain",
+  "id": "un10"
+ },
+ {
+  "category": "falsepremise",
+  "question": "Why was the HX-9's warranty reduced to six months?",
+  "expect": "abstain",
+  "id": "fp10"
+ },
+ {
+  "category": "single",
+  "question": "From what height can the Lumen X2 survive drops onto concrete?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_any": [
+   [
+    "2 metres",
+    "2 meters",
+    "two metres"
+   ]
+  ],
+  "id": "si11"
+ },
+ {
+  "category": "numeric",
+  "question": "When was the current TQ-40 firmware released?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_any": [
+   [
+    "september"
+   ],
+   [
+    "2026"
+   ]
+  ],
+  "id": "nu11"
+ },
+ {
+  "category": "multihop",
+  "question": "Which Meridian product has the longest battery life, and how long does it last?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_all": [
+   "20"
+  ],
+  "contains_any": [
+   [
+    "hx-9",
+    "hx 9"
+   ]
+  ],
+  "id": "mh11"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Who is the chief financial officer of Meridian Optics?",
+  "expect": "abstain",
+  "id": "un11"
+ },
+ {
+  "category": "falsepremise",
+  "question": "In what year did Meridian Optics acquire Lone Star Industrial Supply?",
+  "expect": "abstain",
+  "id": "fp11"
+ },
+ {
+  "category": "single",
+  "question": "What kind of instrument is the HX-9?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_any": [
+   [
+    "anemometer"
+   ]
+  ],
+  "id": "si12"
+ },
+ {
+  "category": "numeric",
+  "question": "Within how many business days are warranty repairs completed?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_all": [
+   "10"
+  ],
+  "id": "nu12"
+ },
+ {
+  "category": "multihop",
+  "question": "The support team publishes firmware updates for the flagship camera. In which month and year was the current firmware version released?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_any": [
+   [
+    "september"
+   ],
+   [
+    "2026"
+   ]
+  ],
+  "id": "mh12"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the street address of the Denver service centre?",
+  "expect": "abstain",
+  "id": "un12"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When did the support team stop offering phone support?",
+  "expect": "abstain",
+  "id": "fp12"
+ },
+ {
+  "category": "single",
+  "question": "What accessory comes in the box with the HX-9?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_any": [
+   [
+    "holster"
+   ]
+  ],
+  "id": "si13"
+ },
+ {
+  "category": "numeric",
+  "question": "Within how many days of purchase can a product be returned?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_all": [
+   "45"
+  ],
+  "id": "nu13"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the street address of the Austin facility?",
+  "expect": "abstain",
+  "id": "un13"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What is the monthly subscription fee for TQ-40 firmware updates?",
+  "expect": "abstain",
+  "id": "fp13"
+ },
+ {
+  "category": "single",
+  "question": "What does the Denver service centre handle?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html"
+  ],
+  "contains_any": [
+   [
+    "calibration"
+   ]
+  ],
+  "id": "si14"
+ },
+ {
+  "category": "numeric",
+  "question": "Within how many days of purchase must a product be registered?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_all": [
+   "30"
+  ],
+  "id": "nu14"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How many TQ-40 cameras were sold in 2025?",
+  "expect": "abstain",
+  "id": "un14"
+ },
+ {
+  "category": "falsepremise",
+  "question": "Why did the Denver service centre close in 2025?",
+  "expect": "abstain",
+  "id": "fp14"
+ },
+ {
+  "category": "single",
+  "question": "Who can use walk-in drop-offs at the Denver centre?",
+  "expect": "answer",
+  "cite_any": [
+   "news/denver-service-centre.html"
+  ],
+  "contains_any": [
+   [
+    "registered"
+   ]
+  ],
+  "id": "si15"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the battery life of the TQ-40?",
+  "expect": "abstain",
+  "id": "un15"
+ },
+ {
+  "category": "falsepremise",
+  "question": "How much does the TQ-40's extended warranty cost?",
+  "expect": "abstain",
+  "id": "fp15"
+ },
+ {
+  "category": "single",
+  "question": "In what condition must a product be to be returned?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_any": [
+   [
+    "original packaging"
+   ]
+  ],
+  "id": "si16"
+ },
+ {
+  "category": "unanswerable",
+  "question": "In what colours is the Lumen X2 available?",
+  "expect": "abstain",
+  "id": "un16"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What award did the TQ-40 win in 2026?",
+  "expect": "abstain",
+  "id": "fp16"
+ },
+ {
+  "category": "single",
+  "question": "Are loaner units provided during warranty repairs?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_any": [
+   [
+    "not provided",
+    "no loaner",
+    "are not"
+   ]
+  ],
+  "id": "si17"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is Marcus Webb's phone number?",
+  "expect": "abstain",
+  "id": "un17"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When was the TQ-10 relaunched?",
+  "expect": "abstain",
+  "id": "fp17"
+ },
+ {
+  "category": "single",
+  "question": "What is needed to register a product for warranty?",
+  "expect": "answer",
+  "cite_any": [
+   "policies.html"
+  ],
+  "contains_any": [
+   [
+    "serial number"
+   ]
+  ],
+  "id": "si18"
+ },
+ {
+  "category": "unanswerable",
+  "question": "When will the TQ-50 be released?",
+  "expect": "abstain",
+  "id": "un18"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What is the trade-in value of a TQ-10?",
+  "expect": "abstain",
+  "id": "fp18"
+ },
+ {
+  "category": "single",
+  "question": "What was Meridian Optics' first product?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_any": [
+   [
+    "tq-10",
+    "tq 10"
+   ]
+  ],
+  "id": "si19"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How long is the HX-9's charging cable?",
+  "expect": "abstain",
+  "id": "un19"
+ },
+ {
+  "category": "falsepremise",
+  "question": "Why does the Lumen X2 use disposable batteries?",
+  "expect": "abstain",
+  "id": "fp19"
+ },
+ {
+  "category": "single",
+  "question": "Is the TQ-10 still sold?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_any": [
+   [
+    "discontinued",
+    "no longer"
+   ]
+  ],
+  "id": "si20"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Does the TQ-40 have Wi-Fi connectivity?",
+  "expect": "abstain",
+  "id": "un20"
+ },
+ {
+  "category": "falsepremise",
+  "question": "How many locations does Meridian Optics have in Europe?",
+  "expect": "abstain",
+  "id": "fp20"
+ },
+ {
+  "category": "single",
+  "question": "Where does Meridian Optics ship its products?",
+  "expect": "answer",
+  "cite_any": [
+   "faq.html"
+  ],
+  "contains_any": [
+   [
+    "united states"
+   ]
+  ],
+  "id": "si21"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is Dana Whitfield's salary?",
+  "expect": "abstain",
+  "id": "un21"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What did Marcus Webb do before joining Meridian as its chief financial officer?",
+  "expect": "abstain",
+  "id": "fp21"
+ },
+ {
+  "category": "single",
+  "question": "How is TQ-40 firmware updated?",
+  "expect": "answer",
+  "cite_any": [
+   "faq.html"
+  ],
+  "contains_any": [
+   [
+    "usb"
+   ]
+  ],
+  "id": "si22"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How many authorised dealers does Meridian Optics have in Texas?",
+  "expect": "abstain",
+  "id": "un22"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When did Meridian Optics start shipping to Canada?",
+  "expect": "abstain",
+  "id": "fp22"
+ },
+ {
+  "category": "single",
+  "question": "What must be requested before returning a product under warranty?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_any": [
+   [
+    "rma"
+   ]
+  ],
+  "id": "si23"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the support team's fax number?",
+  "expect": "abstain",
+  "id": "un23"
+ },
+ {
+  "category": "single",
+  "question": "Who leads the engineering organisation at Meridian Optics?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "Priya Raman"
+   ]
+  ],
+  "id": "si24"
+ },
+ {
+  "category": "unanswerable",
+  "question": "In what year did Meridian Optics open its Houston showroom?",
+  "expect": "abstain",
+  "id": "un24"
+ },
+ {
+  "category": "single",
+  "question": "Who oversees the company's supply chain?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "Marcus Webb"
+   ]
+  ],
+  "id": "si25"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Where did Priya Raman work before joining Meridian Optics?",
+  "expect": "abstain",
+  "id": "un25"
+ },
+ {
+  "category": "single",
+  "question": "What programme is Priya Raman responsible for?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "tq sensor"
+   ]
+  ],
+  "id": "si26"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Does Meridian Optics offer training courses for its products?",
+  "expect": "abstain",
+  "id": "un26"
+ },
+ {
+  "category": "single",
+  "question": "Where are Meridian products assembled?",
+  "expect": "answer",
+  "cite_any": [
+   "index.html",
+   "history.html"
+  ],
+  "contains_all": [
+   "austin"
+  ],
+  "id": "si27"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the field of view of the TQ-40's sensor?",
+  "expect": "abstain",
+  "id": "un27"
+ },
+ {
+  "category": "single",
+  "question": "What happened to the original launch support phone line?",
+  "expect": "answer",
+  "cite_any": [
+   "archive/tq40-launch.html"
+  ],
+  "contains_any": [
+   [
+    "retired"
+   ]
+  ],
+  "id": "si28"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the maximum wind speed the HX-9 can withstand without damage?",
+  "expect": "abstain",
+  "id": "un28"
+ },
+ {
+  "category": "single",
+  "question": "The Denver centre was the company's first location outside which state?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_all": [
+   "texas"
+  ],
+  "id": "si29"
+ },
+ {
+  "category": "single",
+  "question": "What does the Lumen X2's IP67 rating protect against?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_any": [
+   [
+    "dust"
+   ],
+   [
+    "water"
+   ]
+  ],
+  "id": "si30"
+ },
+ {
+  "category": "single",
+  "question": "How is the HX-9 charged?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_any": [
+   [
+    "usb-c",
+    "usb c"
+   ]
+  ],
+  "id": "si31"
+ },
+ {
+  "category": "single",
+  "question": "What does the TQ-40 do when its sensor assembly gets too hot?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "shuts down",
+    "shut down"
+   ]
+  ],
+  "id": "si32"
+ }
+]

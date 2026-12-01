@@ -1,0 +1,11 @@
+# Local development / sample-test dependencies (CPU fallback path).
+# Install llama-cpp-python from its prebuilt CPU wheel index:
+#   pip install -r requirements-cpu.txt \
+#     --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+# This path exists to develop and verify the pipeline without a GPU.
+# It is NOT the submission configuration (the League requires GPU use).
+# llama-cpp-python pinned 2026-11-23 to the version the project's
+# samples were verified with (built from source on this VM; no matching
+# prebuilt CPU wheel existed at build time).
+-r requirements.txt
+llama-cpp-python==0.3.37

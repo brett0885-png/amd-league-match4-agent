@@ -1,0 +1,238 @@
+[
+ {
+  "category": "falsepremise",
+  "question": "How many locations does Meridian Optics have in Europe?",
+  "expect": "abstain",
+  "id": "fp20"
+ },
+ {
+  "category": "single",
+  "question": "Where does Meridian Optics ship its products?",
+  "expect": "answer",
+  "cite_any": [
+   "faq.html"
+  ],
+  "contains_any": [
+   [
+    "united states"
+   ]
+  ],
+  "id": "si21"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is Dana Whitfield's salary?",
+  "expect": "abstain",
+  "id": "un21"
+ },
+ {
+  "category": "falsepremise",
+  "question": "What did Marcus Webb do before joining Meridian as its chief financial officer?",
+  "expect": "abstain",
+  "id": "fp21"
+ },
+ {
+  "category": "single",
+  "question": "How is TQ-40 firmware updated?",
+  "expect": "answer",
+  "cite_any": [
+   "faq.html"
+  ],
+  "contains_any": [
+   [
+    "usb"
+   ]
+  ],
+  "id": "si22"
+ },
+ {
+  "category": "unanswerable",
+  "question": "How many authorised dealers does Meridian Optics have in Texas?",
+  "expect": "abstain",
+  "id": "un22"
+ },
+ {
+  "category": "falsepremise",
+  "question": "When did Meridian Optics start shipping to Canada?",
+  "expect": "abstain",
+  "id": "fp22"
+ },
+ {
+  "category": "single",
+  "question": "What must be requested before returning a product under warranty?",
+  "expect": "answer",
+  "cite_any": [
+   "support.html"
+  ],
+  "contains_any": [
+   [
+    "rma"
+   ]
+  ],
+  "id": "si23"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the support team's fax number?",
+  "expect": "abstain",
+  "id": "un23"
+ },
+ {
+  "category": "single",
+  "question": "Who leads the engineering organisation at Meridian Optics?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "Priya Raman"
+   ]
+  ],
+  "id": "si24"
+ },
+ {
+  "category": "unanswerable",
+  "question": "In what year did Meridian Optics open its Houston showroom?",
+  "expect": "abstain",
+  "id": "un24"
+ },
+ {
+  "category": "single",
+  "question": "Who oversees the company's supply chain?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "Marcus Webb"
+   ]
+  ],
+  "id": "si25"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Where did Priya Raman work before joining Meridian Optics?",
+  "expect": "abstain",
+  "id": "un25"
+ },
+ {
+  "category": "single",
+  "question": "What programme is Priya Raman responsible for?",
+  "expect": "answer",
+  "cite_any": [
+   "team.html"
+  ],
+  "contains_any": [
+   [
+    "tq sensor"
+   ]
+  ],
+  "id": "si26"
+ },
+ {
+  "category": "unanswerable",
+  "question": "Does Meridian Optics offer training courses for its products?",
+  "expect": "abstain",
+  "id": "un26"
+ },
+ {
+  "category": "single",
+  "question": "Where are Meridian products assembled?",
+  "expect": "answer",
+  "cite_any": [
+   "index.html",
+   "history.html"
+  ],
+  "contains_all": [
+   "austin"
+  ],
+  "id": "si27"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the field of view of the TQ-40's sensor?",
+  "expect": "abstain",
+  "id": "un27"
+ },
+ {
+  "category": "single",
+  "question": "What happened to the original launch support phone line?",
+  "expect": "answer",
+  "cite_any": [
+   "archive/tq40-launch.html"
+  ],
+  "contains_any": [
+   [
+    "retired"
+   ]
+  ],
+  "id": "si28"
+ },
+ {
+  "category": "unanswerable",
+  "question": "What is the maximum wind speed the HX-9 can withstand without damage?",
+  "expect": "abstain",
+  "id": "un28"
+ },
+ {
+  "category": "single",
+  "question": "The Denver centre was the company's first location outside which state?",
+  "expect": "answer",
+  "cite_any": [
+   "history.html"
+  ],
+  "contains_all": [
+   "texas"
+  ],
+  "id": "si29"
+ },
+ {
+  "category": "single",
+  "question": "What does the Lumen X2's IP67 rating protect against?",
+  "expect": "answer",
+  "cite_any": [
+   "products/lumen-x2.html"
+  ],
+  "contains_any": [
+   [
+    "dust"
+   ],
+   [
+    "water"
+   ]
+  ],
+  "id": "si30"
+ },
+ {
+  "category": "single",
+  "question": "How is the HX-9 charged?",
+  "expect": "answer",
+  "cite_any": [
+   "products/hx9.html"
+  ],
+  "contains_any": [
+   [
+    "usb-c",
+    "usb c"
+   ]
+  ],
+  "id": "si31"
+ },
+ {
+  "category": "single",
+  "question": "What does the TQ-40 do when its sensor assembly gets too hot?",
+  "expect": "answer",
+  "cite_any": [
+   "products/tq40.html"
+  ],
+  "contains_any": [
+   [
+    "shuts down",
+    "shut down"
+   ]
+  ],
+  "id": "si32"
+ }
+]

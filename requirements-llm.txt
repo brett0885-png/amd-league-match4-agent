@@ -1,0 +1,38 @@
+# LLM-serving dependencies for agent/serve_llm.py.
+# Installed by the Dockerfile with `pip install --no-deps` ON PURPOSE:
+# these are the runtime deps of transformers that are not already in the
+# mandated ROCm base image. Letting pip resolve dependencies freely would
+# pull a CUDA build of torch over the base image's ROCm torch (documented
+# trap in the official challenge briefs) and the submission would score
+# zero. torch itself must NEVER appear here.
+transformers>=4.46
+accelerate>=1.0
+tokenizers>=0.20
+safetensors>=0.4
+huggingface-hub>=0.26
+fsspec>=2024.2
+# Added 2026-11-24 (Docker pipeline fix): with --no-deps, the packages
+# above left transformers / huggingface-hub unimportable against the
+# current base image — pip now resolves transformers 5.x +
+# huggingface-hub 2.x, whose import chain needs the packages below
+# (none of them are in the base image; found by test-import in the base
+# container, one missing module at a time: regex -> httpx2 -> idna ->
+# httpcore2 -> truststore, plus the rest of the httpx2/httpcore2
+# closure). All are small pure-Python wheels; none depends on torch.
+regex
+httpx2
+httpcore2
+idna
+certifi
+truststore
+h11
+h2
+hyperframe
+hpack
+sniffio
+socksio
+# psutil: accelerate imports it at model-load time
+# (get_max_memory, hit by from_pretrained with device_map="auto").
+# Not in the base image; the omission crashed the container at
+# startup in the Little PC rehearsal — caught before the GPU session.
+psutil
